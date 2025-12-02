@@ -1,0 +1,451 @@
+[
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d",
+    "title": "Impossible Travel Detected",
+    "description": "User logged in from unusual location.",
+    "severity": 2,
+    "date": 1732714800000,
+    "tags": ["auth", "impossible-travel", "insider", "hr", "anomaly"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["h.potter"],
+        "message": "Insider user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e",
+    "title": "Impossible Travel Detected",
+    "description": "User logged in from unusual location.",
+    "severity": 2,
+    "date": 1732715100000,
+    "tags": ["auth", "impossible-travel", "insider", "hr", "anomaly"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["h.potter"],
+        "message": "Insider user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f",
+    "title": "Impossible Travel Detected",
+    "description": "User logged in from unusual location.",
+    "severity": 2,
+    "date": 1732715400000,
+    "tags": ["auth", "impossible-travel", "insider", "hr", "anomaly"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["h.potter"],
+        "message": "Insider user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "4d5e6f7a-8b9c-0d1e-2f3a-4b5c6d7e8f9a",
+    "title": "Impossible Travel Detected",
+    "description": "User logged in from unusual location.",
+    "severity": 2,
+    "date": 1732715700000,
+    "tags": ["auth", "impossible-travel", "insider", "hr", "anomaly"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["h.potter"],
+        "message": "Insider user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Data Access",
+    "source": "Agent_Simulation",
+    "sourceRef": "5e6f7a8b-9c0d-1e2f-3a4b-5c6d7e8f9a0b",
+    "title": "Restricted File Access",
+    "description": "User accessed sensitive HR salary data.",
+    "severity": 3,
+    "date": 1732716000000,
+    "tags": ["data-access", "insider", "hr", "sensitive", "salary"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["h.potter"],
+        "message": "Insider user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "filename",
+        "data": ["/HR/Salaries/2024"],
+        "message": "Sensitive path",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Data Access",
+    "source": "Agent_Simulation",
+    "sourceRef": "6f7a8b9c-0d1e-2f3a-4b5c-6d7e8f9a0b1c",
+    "title": "Restricted File Access",
+    "description": "User accessed sensitive HR salary data.",
+    "severity": 3,
+    "date": 1732716300000,
+    "tags": ["data-access", "insider", "hr", "sensitive", "salary"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["h.potter"],
+        "message": "Insider user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "filename",
+        "data": ["/HR/Salaries/2024"],
+        "message": "Sensitive path",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Data Access",
+    "source": "Agent_Simulation",
+    "sourceRef": "7a8b9c0d-1e2f-3a4b-5c6d-7e8f9a0b1c2d",
+    "title": "Restricted File Access",
+    "description": "User accessed sensitive HR salary data.",
+    "severity": 3,
+    "date": 1732716600000,
+    "tags": ["data-access", "insider", "hr", "sensitive", "salary"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["h.potter"],
+        "message": "Insider user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "filename",
+        "data": ["/HR/Salaries/2024"],
+        "message": "Sensitive path",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Data Access",
+    "source": "Agent_Simulation",
+    "sourceRef": "8b9c0d1e-2f3a-4b5c-6d7e-8f9a0b1c2d3e",
+    "title": "Restricted File Access",
+    "description": "User accessed sensitive HR salary data.",
+    "severity": 3,
+    "date": 1732716900000,
+    "tags": ["data-access", "insider", "hr", "sensitive", "salary"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["h.potter"],
+        "message": "Insider user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "filename",
+        "data": ["/HR/Salaries/2024"],
+        "message": "Sensitive path",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Data Access",
+    "source": "Agent_Simulation",
+    "sourceRef": "9c0d1e2f-3a4b-5c6d-7e8f-9a0b1c2d3e4f",
+    "title": "Restricted File Access",
+    "description": "User accessed sensitive HR salary data.",
+    "severity": 3,
+    "date": 1732717200000,
+    "tags": ["data-access", "insider", "hr", "sensitive", "salary"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["h.potter"],
+        "message": "Insider user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "filename",
+        "data": ["/HR/Salaries/2024"],
+        "message": "Sensitive path",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Exfiltration",
+    "source": "Agent_Simulation",
+    "sourceRef": "0d1e2f3a-4b5c-6d7e-8f9a-0b1c2d3e4f5a",
+    "title": "Large Data Upload",
+    "description": "Upload of 5GB to external IP.",
+    "severity": 4,
+    "date": 1732717500000,
+    "tags": ["exfiltration", "insider", "hr", "data-leak", "critical"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["h.potter"],
+        "message": "Insider user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["8.8.8.8"],
+        "message": "Exfiltration IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Exfiltration",
+    "source": "Agent_Simulation",
+    "sourceRef": "1e2f3a4b-5c6d-7e8f-9a0b-1c2d3e4f5a6b",
+    "title": "Large Data Upload",
+    "description": "Upload of 5GB to external IP.",
+    "severity": 4,
+    "date": 1732717800000,
+    "tags": ["exfiltration", "insider", "hr", "data-leak", "critical"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["h.potter"],
+        "message": "Insider user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["8.8.8.8"],
+        "message": "Exfiltration IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Exfiltration",
+    "source": "Agent_Simulation",
+    "sourceRef": "2f3a4b5c-6d7e-8f9a-0b1c-2d3e4f5a6b7c",
+    "title": "Large Data Upload",
+    "description": "Upload of 5GB to external IP.",
+    "severity": 4,
+    "date": 1732718100000,
+    "tags": ["exfiltration", "insider", "hr", "data-leak", "critical"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["h.potter"],
+        "message": "Insider user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["8.8.8.8"],
+        "message": "Exfiltration IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Exfiltration",
+    "source": "Agent_Simulation",
+    "sourceRef": "3a4b5c6d-7e8f-9a0b-1c2d-3e4f5a6b7c8d",
+    "title": "Large Data Upload",
+    "description": "Upload of 5GB to external IP.",
+    "severity": 4,
+    "date": 1732718400000,
+    "tags": ["exfiltration", "insider", "hr", "data-leak", "critical"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["h.potter"],
+        "message": "Insider user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["8.8.8.8"],
+        "message": "Exfiltration IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Exfiltration",
+    "source": "Agent_Simulation",
+    "sourceRef": "4b5c6d7e-8f9a-0b1c-2d3e-4f5a6b7c8d9e",
+    "title": "Large Data Upload",
+    "description": "Upload of 5GB to external IP.",
+    "severity": 4,
+    "date": 1732718700000,
+    "tags": ["exfiltration", "insider", "hr", "data-leak", "critical"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["h.potter"],
+        "message": "Insider user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["8.8.8.8"],
+        "message": "Exfiltration IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Exfiltration",
+    "source": "Agent_Simulation",
+    "sourceRef": "5c6d7e8f-9a0b-1c2d-3e4f-5a6b7c8d9e0f",
+    "title": "Large Data Upload",
+    "description": "Upload of 5GB to external IP.",
+    "severity": 4,
+    "date": 1732719000000,
+    "tags": ["exfiltration", "insider", "hr", "data-leak", "critical"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["h.potter"],
+        "message": "Insider user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["8.8.8.8"],
+        "message": "Exfiltration IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  }
+]
+

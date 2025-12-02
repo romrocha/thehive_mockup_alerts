@@ -1,0 +1,483 @@
+[
+  {
+    "type": "Phishing",
+    "source": "Agent_Simulation",
+    "sourceRef": "a1f2e8d4-9c3b-4a1e-8f7d-1a2b3c4d5e6f",
+    "title": "Suspicious Email",
+    "description": "User received invoice with macro.",
+    "severity": 2,
+    "date": 1732708800000,
+    "tags": ["phishing", "email", "macro", "finance", "invoice"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["45.10.20.99"],
+        "message": "Attacker IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "username",
+        "data": ["b.smith"],
+        "message": "Victim user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Phishing",
+    "source": "Agent_Simulation",
+    "sourceRef": "b2e3f9d5-1d4c-5b2f-9e8d-2b3c4d5e6f7a",
+    "title": "Suspicious Email",
+    "description": "User received invoice with macro.",
+    "severity": 2,
+    "date": 1732709100000,
+    "tags": ["phishing", "email", "macro", "finance", "invoice"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["45.10.20.99"],
+        "message": "Attacker IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "username",
+        "data": ["b.smith"],
+        "message": "Victim user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Phishing",
+    "source": "Agent_Simulation",
+    "sourceRef": "c3f4a0e6-2e5d-6c3a-0f9e-3c4d5e6f7a8b",
+    "title": "Suspicious Email",
+    "description": "User received invoice with macro.",
+    "severity": 2,
+    "date": 1732709400000,
+    "tags": ["phishing", "email", "macro", "finance", "invoice"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["45.10.20.99"],
+        "message": "Attacker IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "username",
+        "data": ["b.smith"],
+        "message": "Victim user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Phishing",
+    "source": "Agent_Simulation",
+    "sourceRef": "d4e5b1f7-3f6e-7d4b-1a0f-4d5e6f7a8b9c",
+    "title": "Suspicious Email",
+    "description": "User received invoice with macro.",
+    "severity": 2,
+    "date": 1732709700000,
+    "tags": ["phishing", "email", "macro", "finance", "invoice"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["45.10.20.99"],
+        "message": "Attacker IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "username",
+        "data": ["b.smith"],
+        "message": "Victim user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Process",
+    "source": "Agent_Simulation",
+    "sourceRef": "e5f6c2a8-4a7f-8e5c-2b1a-5e6f7a8b9c0d",
+    "title": "PowerShell Suspicious Script",
+    "description": "Encoded command executed by user.",
+    "severity": 3,
+    "date": 1732710000000,
+    "tags": ["powershell", "execution", "encoded", "suspicious", "finance"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["b.smith"],
+        "message": "Victim user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["45.10.20.99"],
+        "message": "Attacker IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Process",
+    "source": "Agent_Simulation",
+    "sourceRef": "f6a7d3b9-5b8a-9f6d-3c2b-6f7a8b9c0d1e",
+    "title": "PowerShell Suspicious Script",
+    "description": "Encoded command executed by user.",
+    "severity": 3,
+    "date": 1732710300000,
+    "tags": ["powershell", "execution", "encoded", "suspicious", "finance"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["b.smith"],
+        "message": "Victim user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["45.10.20.99"],
+        "message": "Attacker IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Process",
+    "source": "Agent_Simulation",
+    "sourceRef": "a7b8e4c0-6c9b-0a7e-4d3c-7a8b9c0d1e2f",
+    "title": "PowerShell Suspicious Script",
+    "description": "Encoded command executed by user.",
+    "severity": 3,
+    "date": 1732710600000,
+    "tags": ["powershell", "execution", "encoded", "suspicious", "finance"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["b.smith"],
+        "message": "Victim user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["45.10.20.99"],
+        "message": "Attacker IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Process",
+    "source": "Agent_Simulation",
+    "sourceRef": "b8c9f5d1-7d0c-1b8f-5e4d-8b9c0d1e2f3a",
+    "title": "PowerShell Suspicious Script",
+    "description": "Encoded command executed by user.",
+    "severity": 3,
+    "date": 1732710900000,
+    "tags": ["powershell", "execution", "encoded", "suspicious", "finance"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["b.smith"],
+        "message": "Victim user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["45.10.20.99"],
+        "message": "Attacker IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Process",
+    "source": "Agent_Simulation",
+    "sourceRef": "c9d0a6e2-8e1d-2c9a-6f5e-9c0d1e2f3a4b",
+    "title": "PowerShell Suspicious Script",
+    "description": "Encoded command executed by user.",
+    "severity": 3,
+    "date": 1732711200000,
+    "tags": ["powershell", "execution", "encoded", "suspicious", "finance"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["b.smith"],
+        "message": "Victim user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["45.10.20.99"],
+        "message": "Attacker IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Process",
+    "source": "Agent_Simulation",
+    "sourceRef": "d0e1b7f3-9f2e-3d0b-7a6f-0d1e2f3a4b5c",
+    "title": "PowerShell Suspicious Script",
+    "description": "Encoded command executed by user.",
+    "severity": 3,
+    "date": 1732711500000,
+    "tags": ["powershell", "execution", "encoded", "suspicious", "finance"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["b.smith"],
+        "message": "Victim user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["45.10.20.99"],
+        "message": "Attacker IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Ransomware",
+    "source": "Agent_Simulation",
+    "sourceRef": "e1f2c8a4-0a3f-4e1c-8b7a-1e2f3a4b5c6d",
+    "title": "File Encryption Detected",
+    "description": "High volume file writes detected.",
+    "severity": 4,
+    "date": 1732711800000,
+    "tags": ["ransomware", "encryption", "impact", "finance", "critical"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "hash",
+        "data": ["e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"],
+        "message": "Malware hash",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "username",
+        "data": ["b.smith"],
+        "message": "Victim user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Ransomware",
+    "source": "Agent_Simulation",
+    "sourceRef": "f2a3d9b5-1b4a-5f2d-9c8b-2f3a4b5c6d7e",
+    "title": "File Encryption Detected",
+    "description": "High volume file writes detected.",
+    "severity": 4,
+    "date": 1732712100000,
+    "tags": ["ransomware", "encryption", "impact", "finance", "critical"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "hash",
+        "data": ["e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"],
+        "message": "Malware hash",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "username",
+        "data": ["b.smith"],
+        "message": "Victim user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Ransomware",
+    "source": "Agent_Simulation",
+    "sourceRef": "a3b4e0c6-2c5b-6a3e-0d9c-3a4b5c6d7e8f",
+    "title": "File Encryption Detected",
+    "description": "High volume file writes detected.",
+    "severity": 4,
+    "date": 1732712400000,
+    "tags": ["ransomware", "encryption", "impact", "finance", "critical"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "hash",
+        "data": ["e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"],
+        "message": "Malware hash",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "username",
+        "data": ["b.smith"],
+        "message": "Victim user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Ransomware",
+    "source": "Agent_Simulation",
+    "sourceRef": "b4c5f1d7-3d6c-7b4f-1e0d-4b5c6d7e8f9a",
+    "title": "File Encryption Detected",
+    "description": "High volume file writes detected.",
+    "severity": 4,
+    "date": 1732712700000,
+    "tags": ["ransomware", "encryption", "impact", "finance", "critical"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "hash",
+        "data": ["e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"],
+        "message": "Malware hash",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "username",
+        "data": ["b.smith"],
+        "message": "Victim user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Ransomware",
+    "source": "Agent_Simulation",
+    "sourceRef": "c5d6a2e8-4e7d-8c5a-2f1e-5c6d7e8f9a0b",
+    "title": "File Encryption Detected",
+    "description": "High volume file writes detected.",
+    "severity": 4,
+    "date": 1732713000000,
+    "tags": ["ransomware", "encryption", "impact", "finance", "critical"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "hash",
+        "data": ["e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"],
+        "message": "Malware hash",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "username",
+        "data": ["b.smith"],
+        "message": "Victim user",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  }
+]
+

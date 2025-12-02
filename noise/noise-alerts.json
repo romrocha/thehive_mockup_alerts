@@ -1,0 +1,1867 @@
+[
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732720000000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["j.doe"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.1.100"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Update",
+    "source": "Agent_Simulation",
+    "sourceRef": "n2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6d7",
+    "title": "Software Update",
+    "description": "Service account performed system update.",
+    "severity": 1,
+    "date": 1732720300000,
+    "tags": ["update", "system", "service-account"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["svc_update"],
+        "message": "Service account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7e8",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732720600000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.50"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n4d5e6f7-a8b9-c0d1-e2f3-a4b5c6d7e8f9",
+    "title": "High CPU",
+    "description": "Database server experiencing high CPU usage.",
+    "severity": 2,
+    "date": 1732720900000,
+    "tags": ["system", "cpu", "database"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.0.25"],
+        "message": "Database server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n5e6f7a8-b9c0-d1e2-f3a4-b5c6d7e8f9a0",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732721200000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["admin"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.2.45"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n6f7a8b9-c0d1-e2f3-a4b5-c6d7e8f9a0b1",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732721500000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.51"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Update",
+    "source": "Agent_Simulation",
+    "sourceRef": "n7a8b9c0-d1e2-f3a4-b5c6-d7e8f9a0b1c2",
+    "title": "Software Update",
+    "description": "Service account performed system update.",
+    "severity": 1,
+    "date": 1732721800000,
+    "tags": ["update", "system", "service-account"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["svc_patch"],
+        "message": "Service account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n8b9c0d1-e2f3-a4b5-c6d7-e8f9a0b1c2d3",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732722100000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["m.johnson"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.1.150"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n9c0d1e2-f3a4-b5c6-d7e8-f9a0b1c2d3e4",
+    "title": "High CPU",
+    "description": "Database server experiencing high CPU usage.",
+    "severity": 2,
+    "date": 1732722400000,
+    "tags": ["system", "cpu", "database"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.0.30"],
+        "message": "Database server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n0d1e2f3-a4b5-c6d7-e8f9-a0b1c2d3e4f5",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732722700000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.52"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n1e2f3a4-b5c6-d7e8-f9a0-b1c2d3e4f5a6",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732723000000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["r.williams"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.3.88"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Update",
+    "source": "Agent_Simulation",
+    "sourceRef": "n2f3a4b5-c6d7-e8f9-a0b1-c2d3e4f5a6b7",
+    "title": "Software Update",
+    "description": "Service account performed system update.",
+    "severity": 1,
+    "date": 1732723300000,
+    "tags": ["update", "system", "service-account"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["svc_deploy"],
+        "message": "Service account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n3a4b5c6-d7e8-f9a0-b1c2-d3e4f5a6b7c8",
+    "title": "High Memory",
+    "description": "Web server experiencing high memory usage.",
+    "severity": 2,
+    "date": 1732723600000,
+    "tags": ["system", "memory", "webserver"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.1.10"],
+        "message": "Web server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n4b5c6d7-e8f9-a0b1-c2d3-e4f5a6b7c8d9",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732723900000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["t.brown"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.1.200"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n5c6d7e8-f9a0-b1c2-d3e4-f5a6b7c8d9e0",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732724200000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.53"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Update",
+    "source": "Agent_Simulation",
+    "sourceRef": "n6d7e8f9-a0b1-c2d3-e4f5-a6b7c8d9e0f1",
+    "title": "Software Update",
+    "description": "Service account performed system update.",
+    "severity": 1,
+    "date": 1732724500000,
+    "tags": ["update", "system", "service-account"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["svc_ansible"],
+        "message": "Service account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n7e8f9a0-b1c2-d3e4-f5a6-b7c8d9e0f1a2",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732724800000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["k.davis"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.2.75"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n8f9a0b1-c2d3-e4f5-a6b7-c8d9e0f1a2b3",
+    "title": "High CPU",
+    "description": "Database server experiencing high CPU usage.",
+    "severity": 2,
+    "date": 1732725100000,
+    "tags": ["system", "cpu", "database"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.0.35"],
+        "message": "Database server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n9a0b1c2-d3e4-f5a6-b7c8-d9e0f1a2b3c4",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732725400000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.54"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n0b1c2d3-e4f5-a6b7-c8d9-e0f1a2b3c4d5",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732725700000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["p.martinez"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.1.120"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Update",
+    "source": "Agent_Simulation",
+    "sourceRef": "n1c2d3e4-f5a6-b7c8-d9e0-f1a2b3c4d5e6",
+    "title": "Software Update",
+    "description": "Service account performed system update.",
+    "severity": 1,
+    "date": 1732726000000,
+    "tags": ["update", "system", "service-account"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["svc_jenkins"],
+        "message": "Service account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n2d3e4f5-a6b7-c8d9-e0f1-a2b3c4d5e6f7",
+    "title": "Disk Space Low",
+    "description": "Application server running low on disk space.",
+    "severity": 2,
+    "date": 1732726300000,
+    "tags": ["system", "disk", "storage"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.2.20"],
+        "message": "Application server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n3e4f5a6-b7c8-d9e0-f1a2-b3c4d5e6f7a8",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732726600000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.55"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n4f5a6b7-c8d9-e0f1-a2b3-c4d5e6f7a8b9",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732726900000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["s.garcia"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.3.90"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Update",
+    "source": "Agent_Simulation",
+    "sourceRef": "n5a6b7c8-d9e0-f1a2-b3c4-d5e6f7a8b9c0",
+    "title": "Software Update",
+    "description": "Service account performed system update.",
+    "severity": 1,
+    "date": 1732727200000,
+    "tags": ["update", "system", "service-account"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["svc_puppet"],
+        "message": "Service account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n6b7c8d9-e0f1-a2b3-c4d5-e6f7a8b9c0d1",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732727500000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["l.rodriguez"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.1.135"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n7c8d9e0-f1a2-b3c4-d5e6-f7a8b9c0d1e2",
+    "title": "High CPU",
+    "description": "Database server experiencing high CPU usage.",
+    "severity": 2,
+    "date": 1732727800000,
+    "tags": ["system", "cpu", "database"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.0.40"],
+        "message": "Database server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n8d9e0f1-a2b3-c4d5-e6f7-a8b9c0d1e2f3",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732728100000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.56"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n9e0f1a2-b3c4-d5e6-f7a8-b9c0d1e2f3a4",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732728400000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["n.wilson"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.2.110"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Update",
+    "source": "Agent_Simulation",
+    "sourceRef": "n0f1a2b3-c4d5-e6f7-a8b9-c0d1e2f3a4b5",
+    "title": "Software Update",
+    "description": "Service account performed system update.",
+    "severity": 1,
+    "date": 1732728700000,
+    "tags": ["update", "system", "service-account"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["svc_chef"],
+        "message": "Service account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c7",
+    "title": "High Memory",
+    "description": "Web server experiencing high memory usage.",
+    "severity": 2,
+    "date": 1732729000000,
+    "tags": ["system", "memory", "webserver"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.1.15"],
+        "message": "Web server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6d8",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732729300000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.57"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7e9",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732729600000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["c.anderson"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.3.55"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Update",
+    "source": "Agent_Simulation",
+    "sourceRef": "n4d5e6f7-a8b9-c0d1-e2f3-a4b5c6d7e8f0",
+    "title": "Software Update",
+    "description": "Service account performed system update.",
+    "severity": 1,
+    "date": 1732729900000,
+    "tags": ["update", "system", "service-account"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["svc_backup"],
+        "message": "Service account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n5e6f7a8-b9c0-d1e2-f3a4-b5c6d7e8f9a1",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732730200000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["d.thomas"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.1.180"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n6f7a8b9-c0d1-e2f3-a4b5-c6d7e8f9a0b2",
+    "title": "High CPU",
+    "description": "Database server experiencing high CPU usage.",
+    "severity": 2,
+    "date": 1732730500000,
+    "tags": ["system", "cpu", "database"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.0.45"],
+        "message": "Database server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n7a8b9c0-d1e2-f3a4-b5c6-d7e8f9a0b1c3",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732730800000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.58"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Update",
+    "source": "Agent_Simulation",
+    "sourceRef": "n8b9c0d1-e2f3-a4b5-c6d7-e8f9a0b1c2d4",
+    "title": "Software Update",
+    "description": "Service account performed system update.",
+    "severity": 1,
+    "date": 1732731100000,
+    "tags": ["update", "system", "service-account"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["svc_monitor"],
+        "message": "Service account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n9c0d1e2-f3a4-b5c6-d7e8-f9a0b1c2d3e5",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732731400000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["e.jackson"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.2.95"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n0d1e2f3-a4b5-c6d7-e8f9-a0b1c2d3e4f6",
+    "title": "Disk Space Low",
+    "description": "Application server running low on disk space.",
+    "severity": 2,
+    "date": 1732731700000,
+    "tags": ["system", "disk", "storage"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.2.25"],
+        "message": "Application server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n1e2f3a4-b5c6-d7e8-f9a0-b1c2d3e4f5a7",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732732000000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.59"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n2f3a4b5-c6d7-e8f9-a0b1-c2d3e4f5a6b8",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732732300000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["f.white"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.1.165"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Update",
+    "source": "Agent_Simulation",
+    "sourceRef": "n3a4b5c6-d7e8-f9a0-b1c2-d3e4f5a6b7c9",
+    "title": "Software Update",
+    "description": "Service account performed system update.",
+    "severity": 1,
+    "date": 1732732600000,
+    "tags": ["update", "system", "service-account"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["svc_nagios"],
+        "message": "Service account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n4b5c6d7-e8f9-a0b1-c2d3-e4f5a6b7c8d0",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732732900000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["g.harris"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.3.105"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n5c6d7e8-f9a0-b1c2-d3e4-f5a6b7c8d9e1",
+    "title": "High CPU",
+    "description": "Database server experiencing high CPU usage.",
+    "severity": 2,
+    "date": 1732733200000,
+    "tags": ["system", "cpu", "database"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.0.50"],
+        "message": "Database server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n6d7e8f9-a0b1-c2d3-e4f5-a6b7c8d9e0f2",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732733500000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.60"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Update",
+    "source": "Agent_Simulation",
+    "sourceRef": "n7e8f9a0-b1c2-d3e4-f5a6-b7c8d9e0f1a3",
+    "title": "Software Update",
+    "description": "Service account performed system update.",
+    "severity": 1,
+    "date": 1732733800000,
+    "tags": ["update", "system", "service-account"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["svc_terraform"],
+        "message": "Service account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n8f9a0b1-c2d3-e4f5-a6b7-c8d9e0f1a2b4",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732734100000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["i.martin"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.2.130"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n9a0b1c2-d3e4-f5a6-b7c8-d9e0f1a2b3c5",
+    "title": "High Memory",
+    "description": "Web server experiencing high memory usage.",
+    "severity": 2,
+    "date": 1732734400000,
+    "tags": ["system", "memory", "webserver"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.1.20"],
+        "message": "Web server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n0b1c2d3-e4f5-a6b7-c8d9-e0f1a2b3c4d6",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732734700000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.61"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n1c2d3e4-f5a6-b7c8-d9e0-f1a2b3c4d5e7",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732735000000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["v.lee"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.1.210"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Update",
+    "source": "Agent_Simulation",
+    "sourceRef": "n2d3e4f5-a6b7-c8d9-e0f1-a2b3c4d5e6f8",
+    "title": "Software Update",
+    "description": "Service account performed system update.",
+    "severity": 1,
+    "date": 1732735300000,
+    "tags": ["update", "system", "service-account"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["svc_docker"],
+        "message": "Service account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n3e4f5a6-b7c8-d9e0-f1a2-b3c4d5e6f7a9",
+    "title": "Disk Space Low",
+    "description": "Application server running low on disk space.",
+    "severity": 2,
+    "date": 1732735600000,
+    "tags": ["system", "disk", "storage"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.2.30"],
+        "message": "Application server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n4f5a6b7-c8d9-e0f1-a2b3-c4d5e6f7a8b0",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732735900000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.62"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n5a6b7c8-d9e0-f1a2-b3c4-d5e6f7a8b9c1",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732736200000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["w.taylor"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.3.140"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Update",
+    "source": "Agent_Simulation",
+    "sourceRef": "n6b7c8d9-e0f1-a2b3-c4d5-e6f7a8b9c0d2",
+    "title": "Software Update",
+    "description": "Service account performed system update.",
+    "severity": 1,
+    "date": 1732736500000,
+    "tags": ["update", "system", "service-account"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["svc_k8s"],
+        "message": "Service account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n7c8d9e0-f1a2-b3c4-d5e6-f7a8b9c0d1e3",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732736800000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["x.moore"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.2.155"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n8d9e0f1-a2b3-c4d5-e6f7-a8b9c0d1e2f4",
+    "title": "High CPU",
+    "description": "Database server experiencing high CPU usage.",
+    "severity": 2,
+    "date": 1732737100000,
+    "tags": ["system", "cpu", "database"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.0.55"],
+        "message": "Database server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n9e0f1a2-b3c4-d5e6-f7a8-b9c0d1e2f3a5",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732737400000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.63"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n0f1a2b3-c4d5-e6f7-a8b9-c0d1e2f3a4b6",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732737700000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["y.clark"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.1.175"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Update",
+    "source": "Agent_Simulation",
+    "sourceRef": "n1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c8",
+    "title": "Software Update",
+    "description": "Service account performed system update.",
+    "severity": 1,
+    "date": 1732738000000,
+    "tags": ["update", "system", "service-account"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["svc_gitlab"],
+        "message": "Service account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6d9",
+    "title": "High Memory",
+    "description": "Web server experiencing high memory usage.",
+    "severity": 2,
+    "date": 1732738300000,
+    "tags": ["system", "memory", "webserver"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.1.25"],
+        "message": "Web server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7e0",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732738600000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.64"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n4d5e6f7-a8b9-c0d1-e2f3-a4b5c6d7e8f1",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732738900000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["z.walker"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.3.125"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Update",
+    "source": "Agent_Simulation",
+    "sourceRef": "n5e6f7a8-b9c0-d1e2-f3a4-b5c6d7e8f9a2",
+    "title": "Software Update",
+    "description": "Service account performed system update.",
+    "severity": 1,
+    "date": 1732739200000,
+    "tags": ["update", "system", "service-account"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["svc_splunk"],
+        "message": "Service account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n6f7a8b9-c0d1-e2f3-a4b5-c6d7e8f9a0b3",
+    "title": "Disk Space Low",
+    "description": "Application server running low on disk space.",
+    "severity": 2,
+    "date": 1732739500000,
+    "tags": ["system", "disk", "storage"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.2.35"],
+        "message": "Application server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Network",
+    "source": "Agent_Simulation",
+    "sourceRef": "n7a8b9c0-d1e2-f3a4-b5c6-d7e8f9a0b1c4",
+    "title": "Port Scan",
+    "description": "Internal scanner performing routine network scan.",
+    "severity": 1,
+    "date": 1732739800000,
+    "tags": ["network", "port-scan", "scanner"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["10.0.0.65"],
+        "message": "Scanner IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n8b9c0d1-e2f3-a4b5-c6d7-e8f9a0b1c2d5",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732740100000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["a.hall"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.2.185"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "System",
+    "source": "Agent_Simulation",
+    "sourceRef": "n9c0d1e2-f3a4-b5c6-d7e8-f9a0b1c2d3e6",
+    "title": "High CPU",
+    "description": "Database server experiencing high CPU usage.",
+    "severity": 2,
+    "date": 1732740400000,
+    "tags": ["system", "cpu", "database"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "ip",
+        "data": ["172.16.0.60"],
+        "message": "Database server",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  },
+  {
+    "type": "Auth",
+    "source": "Agent_Simulation",
+    "sourceRef": "n0c1d2e3-f4a5-b6c7-d8e9-f0a1b2c3d4e7",
+    "title": "Failed Login",
+    "description": "Bad password attempt detected.",
+    "severity": 1,
+    "date": 1732740700000,
+    "tags": ["auth", "failed-login"],
+    "tlp": 2,
+    "pap": 2,
+    "flag": false,
+    "status": "New",
+    "observables": [
+      {
+        "dataType": "username",
+        "data": ["b.allen"],
+        "message": "User account",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      },
+      {
+        "dataType": "ip",
+        "data": ["192.168.1.195"],
+        "message": "Source IP",
+        "tlp": 2,
+        "ioc": true,
+        "sighted": false
+      }
+    ]
+  }
+]
+
