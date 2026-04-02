@@ -13,6 +13,7 @@ thehive_alerts_mockup/
 ├── noise/                   # Background Noise Alerts (70 alerts)
 │   └── noise-alerts.json
 ├── push_alerts_to_thehive.py
+├── delete_all_alerts.py
 ├── requirements.txt
 └── README.md
 ```
@@ -53,25 +54,26 @@ Or install directly:
 pip install thehive4py
 ```
 
-### 2. Configure TheHive Connection
+### 2. Create Organisation and Org-Admin (required for alert creation)
 
-Edit `push_alerts_to_thehive.py` and update the configuration:
+The admin user doesn't have `manageAlert/create` permission. Create the demo org first:
 
-```python
-config = TheHiveConfig(
-    url="http://localhost:9000",     # Your TheHive URL
-    api_key="YOUR_API_KEY_HERE",     # Your API key
-    verify_ssl=False                  # Set to True for HTTPS
-)
+```bash
+cd ~/dev/Pessoal/thehive_deploy/docker/testing
+bash ./scripts/init_thehive_org.sh
 ```
 
-### 3. Generate TheHive API Key
+This creates org `demo` and user `thehive@thehive.local` / `thehive1234` (org-admin with alert permissions).
 
-1. Log in to your TheHive instance
-2. Click on your profile (top right corner)
-3. Click "Create API Key"
-4. Copy the generated key
-5. Update the `api_key` in the script
+### 3. Configure Connection (optional)
+
+Defaults work with Docker TheHive setup:
+- **URL:** https://localhost/thehive
+- **User:** thehive@thehive.local
+- **Password:** thehive1234
+- **Organisation:** demo
+
+Override via env vars: `THEHIVE_URL`, `THEHIVE_USERNAME`, `THEHIVE_PASSWORD`, `THEHIVE_ORGANISATION`, `THEHIVE_API_KEY`
 
 ## Usage
 
@@ -80,6 +82,34 @@ config = TheHiveConfig(
 ```bash
 python push_alerts_to_thehive.py
 ```
+
+### Delete All Alerts
+
+```bash
+python delete_all_alerts.py
+```
+
+Uses the same env vars as push. Deletes all alerts from the configured organisation.
+
+### Compare Agent Results vs Ground Truth
+
+After running the LangGraph agent to triage alerts, compare TheHive state with expected outcomes:
+
+```bash
+# From thehive_mockup_alerts (loads ../thehive-langgraph-agent/.env if dotenv installed)
+python compare_agent_results.py
+```
+
+With env from agent project:
+```bash
+pip install python-dotenv  # if not installed
+cd thehive_mockup_alerts && python compare_agent_results.py
+```
+The script auto-loads `../thehive-langgraph-agent/.env` when dotenv is available.
+
+**Ground truth:**
+- Campaign A & B: alerts should be promoted/merged to case (status Imported or has case link)
+- Noise: alerts should be closed as FalsePositive or Ignored
 
 This will:
 - Connect to your TheHive instance

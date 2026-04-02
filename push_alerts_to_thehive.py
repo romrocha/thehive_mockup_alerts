@@ -8,10 +8,15 @@ then pushes them to a local TheHive instance using the TheHive4py API.
 
 import json
 import logging
+import os
 import sys
+import warnings
 from pathlib import Path
 from typing import Dict, List, Any, Optional
 from dataclasses import dataclass
+
+# Suppress InsecureRequestWarning when using self-signed certs
+warnings.filterwarnings("ignore", message="Unverified HTTPS request")
 
 try:
     from thehive4py import TheHiveApi
@@ -33,9 +38,12 @@ logger = logging.getLogger(__name__)
 @dataclass
 class TheHiveConfig:
     """Configuration for TheHive instance connection."""
-    url: str = "http://localhost:9000/thehive"
-    api_key: str = "YOUR_API_KEY_HERE"
-    verify_ssl: bool = False
+    url: str = "https://localhost/thehive"
+    api_key: Optional[str] = None
+    username: Optional[str] = None
+    password: Optional[str] = None
+    organisation: Optional[str] = None  # Required for creating alerts (e.g. "demo")
+    verify_ssl: bool = False  # False for self-signed certs (Docker setup)
 
 
 class AlertPusher:
@@ -56,23 +64,62 @@ class AlertPusher:
         self.config = config
         self.api: Optional[TheHiveApi] = None
         self._connect()
+        self._validate_auth()
     
     def _connect(self) -> None:
         """
         Establish connection to TheHive instance.
-        
-        Raises:
-            Exception: If connection to TheHive fails
+        Uses API key or username/password (Basic auth).
         """
         try:
-            self.api = TheHiveApi(
-                url=self.config.url,
-                apikey=self.config.api_key,
-                verify=self.config.verify_ssl
-            )
+            if self.config.api_key:
+                self.api = TheHiveApi(
+                    url=self.config.url,
+                    apikey=self.config.api_key,
+                    organisation=self.config.organisation,
+                    verify=self.config.verify_ssl
+                )
+            elif self.config.username and self.config.password:
+                self.api = TheHiveApi(
+                    url=self.config.url,
+                    username=self.config.username,
+                    password=self.config.password,
+                    organisation=self.config.organisation,
+                    verify=self.config.verify_ssl
+                )
+            else:
+                raise ValueError(
+                    "Provide either api_key or (username + password). "
+                    "For default TheHive Docker: username=admin@thehive.local, password=secret"
+                )
             logger.info(f"Connected to TheHive instance at {self.config.url}")
         except Exception as e:
             logger.error(f"Failed to connect to TheHive: {e}")
+            raise
+    
+    def _validate_auth(self) -> None:
+        """
+        Validate API key by fetching current user.
+        Fails fast with clear message if authentication fails.
+        """
+        try:
+            user = self.api.user.get_current()
+            logger.info(f"Authenticated as: {user.get('name', user.get('login', 'unknown'))}")
+        except Exception as e:
+            error_msg = str(e).lower()
+            if "auth" in error_msg or "401" in error_msg or "authentication" in error_msg:
+                logger.error("Authentication failed - check credentials.")
+                if self.config.api_key:
+                    logger.info(
+                        "API key invalid. Try username/password instead:\n"
+                        "  THEHIVE_USERNAME=admin@thehive.local THEHIVE_PASSWORD=secret "
+                        "THEHIVE_API_KEY= python push_alerts_to_thehive.py"
+                    )
+                else:
+                    logger.info(
+                        "Check THEHIVE_USERNAME and THEHIVE_PASSWORD. "
+                        "Default: admin@thehive.local / secret"
+                    )
             raise
     
     def read_alert_file(self, file_path: Path) -> List[Dict[str, Any]]:
@@ -219,6 +266,16 @@ class AlertPusher:
                 f"✗ Error pushing alert {alert_data.get('sourceRef', 'unknown')}: "
                 f"{type(e).__name__} - {str(e)}"
             )
+            if "AuthorizationError" in type(e).__name__ or "manageAlert" in str(e):
+                if not getattr(self, "_auth_hint_shown", False):
+                    self._auth_hint_shown = True
+                    logger.info(
+                        "💡 Dica: Crie a org 'demo' e o usuário org-admin primeiro:\n"
+                        "  cd ~/dev/Pessoal/thehive_deploy/docker/testing\n"
+                        "  bash ./scripts/init_thehive_org.sh\n"
+                        "  Depois use: THEHIVE_USERNAME=thehive@thehive.local "
+                        "THEHIVE_PASSWORD=thehive1234 THEHIVE_ORGANISATION=demo"
+                    )
             return False
     
     def push_alerts_from_file(self, file_path: Path) -> Dict[str, int]:
@@ -314,27 +371,21 @@ def main() -> None:
     This function initializes the configuration, creates an AlertPusher instance,
     and pushes all alerts to TheHive.
     """
-    # Configuration - UPDATE THESE VALUES FOR YOUR ENVIRONMENT
+    # Configuration - API key OR username/password (Basic auth)
+    # Org-admin (thehive@thehive.local) has manageAlert/create permission
+    api_key = os.environ.get("THEHIVE_API_KEY") or None
+    username = os.environ.get("THEHIVE_USERNAME", "thehive@thehive.local")
+    password = os.environ.get("THEHIVE_PASSWORD", "thehive1234")
+    organisation = os.environ.get("THEHIVE_ORGANISATION", "demo")
+
     config = TheHiveConfig(
-        url="http://localhost:9000/thehive",  # Change to your TheHive URL
-        api_key="ol0Czn5lm9zM/s9tHAdHRZEjwigJSYg7",  # Change to your API key
-        verify_ssl=False  # Set to True if using HTTPS with valid cert
+        url=os.environ.get("THEHIVE_URL", "https://localhost/thehive"),
+        api_key=api_key,
+        username=username if not api_key else None,
+        password=password if not api_key else None,
+        organisation=organisation,
+        verify_ssl=os.environ.get("THEHIVE_VERIFY_SSL", "false").lower() == "true"
     )
-    
-    # Validate configuration
-    if config.api_key == "YOUR_API_KEY_HERE":
-        logger.error(
-            "⚠️  API key not configured! "
-            "Please update the api_key in the TheHiveConfig."
-        )
-        logger.info(
-            "You can generate an API key in TheHive:\n"
-            "  1. Log in to TheHive\n"
-            "  2. Go to your profile (top right)\n"
-            "  3. Click 'Create API Key'\n"
-            "  4. Copy the key and update this script"
-        )
-        sys.exit(1)
     
     # Get the script's directory (base directory for alerts)
     base_dir = Path(__file__).parent
